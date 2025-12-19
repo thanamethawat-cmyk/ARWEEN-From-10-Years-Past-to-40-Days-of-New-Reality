@@ -1,0 +1,9 @@
+{
+  "name": "ARWEEN: From 10 Years Past to 40 Days of New Reality",
+  "description": "A single source of truth for disaster resilience, combining 10-year historical analytics, trusted government alerts, and personalized 40-day emergency plans (PERP).",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
